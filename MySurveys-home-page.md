@@ -1,14 +1,10 @@
-Welcome to the OnePoint-Global-MySurveys-App-Android wiki!
+Welcome to [MySurveys App](https://play.google.com/store/apps/details?id=com.opg.my.surveys), the survey app that allows you to quickly and easily participate in mobile surveys no matter if you are off or online- leaving feedback when it is convenient for you, anytime and anywhere.
 
-
-
-A Mobile application for collecting feedback. You can download our app and customise it for your own needs taking advantage. The My Surveys App take full advantage of the Mobile FeedBack App SDK allowing you to take control of the feedback process and add your own features or integrate it with your own systems.
-
-Welcome to My Surveys App, the survey app that allows you to quickly and easily participate in mobile surveys no matter if you are off or online- leaving feedback when it is convenient for you, anytime and anywhere.
+A mobile application for collecting feedback. You can download our app and customise it for your own needs taking advantage. The [MySurveys App](https://play.google.com/store/apps/details?id=com.opg.my.surveys) take full advantage of the Mobile FeedBack App SDK allowing you to take control of the feedback process and add your own features or integrate it with your own systems.
 
 Accessible from both iOS and Android app stores, the My Surveys App from OnePoint Global offers a highly intuitive user experience that allows you to send feedback through - pictures, voice, video, geolocation, QR codes, barcode scanning and touch control ratings and rankings.
 
-My Surveys App offers far more than a standard feedback mechanism, download it now to start sharing your feedback.
+[MySurveys App](https://play.google.com/store/apps/details?id=com.opg.my.surveys) offers far more than a standard feedback mechanism, download it now to start sharing your feedback.
 ## LogIn Page
 ![login](https://user-images.githubusercontent.com/26483692/38795224-20670a14-4175-11e8-9a60-825f6e617f53.png)
 
