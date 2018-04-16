@@ -17,5 +17,9 @@ This is the login screen of MySurveys app. Once you got the username and passwor
 ## Surveys
 ![surveys](https://user-images.githubusercontent.com/26483692/38795667-9b7b97e6-4176-11e8-8d7a-d444de2cf0db.png)
 
+All the surveys assigned to panellist are listed here. You can take the survey by clicking the survey.
+
 ## Geofence Surveys
 ![geofence surveys](https://user-images.githubusercontent.com/26483692/38795666-9b501cec-4176-11e8-962d-ea4895d3ebb4.png)
+
+All the geofence surveys assigned to panellist are listed here. Once you enter the geofence region, the survey which is assigned for that location will get enable after that you can take that survey.
