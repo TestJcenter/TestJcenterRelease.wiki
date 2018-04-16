@@ -13,3 +13,9 @@ My Surveys App offers far more than a standard feedback mechanism, download it n
 ![login](https://user-images.githubusercontent.com/26483692/38795224-20670a14-4175-11e8-9a60-825f6e617f53.png)
 
 This is the login screen of MySurveys app. Once you got the username and password ,you can login to app and can take the surveys assigned to you.
+
+## Surveys
+![surveys](https://user-images.githubusercontent.com/26483692/38795667-9b7b97e6-4176-11e8-8d7a-d444de2cf0db.png)
+
+## Geofence Surveys
+![geofence surveys](https://user-images.githubusercontent.com/26483692/38795666-9b501cec-4176-11e8-962d-ea4895d3ebb4.png)
